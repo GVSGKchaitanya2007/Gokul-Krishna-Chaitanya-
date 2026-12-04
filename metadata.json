@@ -1,0 +1,8 @@
+{
+  "name": "CareerPilot AI",
+  "description": "Personal AI Career OS guiding students from Class 10 to their first job with personalised career discovery, roadmaps, skill learning plans, project blueprints, and live opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
